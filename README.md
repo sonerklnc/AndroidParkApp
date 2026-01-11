@@ -84,7 +84,7 @@ Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
 
 **Senin Adın**
 
-- GitHub: [@kullanici-adi](https://github.com/kullanici-adi)
+- GitHub: [@sonerklnc](https://github.com/sonerklnc)
 
 ## 🤝 Katkıda Bulunma
 
@@ -107,7 +107,7 @@ Bu projeyi beğendiyseniz, yıldız vermeyi unutmayın! ⭐
 
 ## 🐛 Bilinen Sorunlar
 
-Henüz bilinen bir sorun yoktur. Sorun bulursanız [Issues](https://github.com/kullanici-adi/ParkAppAndroid/issues) bölümünden bildirebilirsiniz.
+Henüz bilinen bir sorun yoktur. Sorun bulursanız [Issues](https://github.com/sonerklnc) bölümünden bildirebilirsiniz.
 
 ## 📞 İletişim
 
